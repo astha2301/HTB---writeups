@@ -33,6 +33,8 @@ This repository documents my cybersecurity learning journey through hands-on lab
 | [Dancing](./Dancing/) | Very Easy | Windows | ✅ Completed |
 | [Redeemer](./Redeemer/) | Very Easy | Linux | ✅ Completed |
 | [Cap](./Cap/) | Easy | Linux | ✅ Completed |
+| [Management](./management/) | Medium | Linux | ✅ Completed |
+| [Unclaimed](./unclaimed/) | Medium | linux | ✅ Completed |
 
 ## 📚 What Each Writeup Contains
 
